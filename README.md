@@ -40,7 +40,7 @@
 ### 📚 Proyectos Destacados
 
 - [Shopify ERP Middleware](https://github.com/alirioi/shopify-erp-middleware) - Desarrollo B2B para resolver la falta de integración nativa, sincronizando catálogos y operaciones entre Shopify y el ERP Shopmonkey.
-- [Quiniela Mundial 2026](URL_DEL_REPO_O_DEMO) - Aplicación web en tiempo real construida con Astro, React, Tailwind CSS y Supabase, con bloqueo automático de pronósticos, tabla de posiciones dinámica y panel de administración.
+- [Quiniela Mundial 2026](https://github.com/alirioi/quiniela-mundial-2026) - Aplicación web en tiempo real construida con Astro, React, Tailwind CSS y Supabase, con bloqueo automático de pronósticos, tabla de posiciones dinámica y panel de administración.
 - [VES Monitor Bot](https://github.com/alirioi/ves-monitor-bot) - Bot de Telegram desarrollado en Node.js y Supabase para monitorear tasas de cambio (USD/EUR/VES) con sistema de suscripción y alertas automáticas.
 - [Portafolio Personal](https://alirioi.dev) - Construido con Astro para un rendimiento óptimo y diseño adaptativo.
 
